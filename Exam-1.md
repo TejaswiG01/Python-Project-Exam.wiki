@@ -2,9 +2,9 @@
 The objective of this project is to gain basic understanding of Python and Machine Learning concepts in both supervised and unsupervised techniques and apply this knowledge so as to get optimal solution for each program that requires to do the following:
 1.	The objective of first task is dataset manipulation and a supervised method classification of our choice. 
 2.	The objective of second task is of applying a K-means unsupervised method to a given set of data. 
-3.	.
+3.	The objective of this task is to analyse the dataset and model, analyse it.
 4.	Cleaning the text data of the given dataset and applying the techniques for transforming the text data into numeric format using Count Vectorization and Tfidf Vectorization followed by evaluating the model and interpreting the result.
-5.	.
+5.	The objective of the task is to perform exploratory data analysis on any dataset. Applying Naïve Bayes, SVM and KNN classification methods and find the accuracy. Also applying linear SVM and non-linear SVM and find the accuracy.
 
 ## Workflow
 The workflow is common across all the programs:
@@ -17,6 +17,7 @@ The workflow is common across all the programs:
 
 ## Approaches:
 ### Task 1: 
+
 **Implementation:**
 * In this program, initially we have loaded the given data set and created data frame by using pandas library.
 * Then sliced the target column i.e., ‘class’ of dataset into “y” and remaining other columns into “x”.
@@ -59,8 +60,21 @@ It comprises of resampling of the data to minimize the impacts of class imbalanc
 ![](https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%201/Screenshots/2_7.JPG)
 
 ### Task 3:
+
+**Implementation:**
+The objective of this task is to analyse the given weather dataset, hourly temperature in that data. And also, build the model and performance analysis is done. Here we have plotted the graph with different parameters. 
+![](https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%201/Screenshots/3_1.png)
+![](https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%201/Screenshots/3_2.png)
+![](https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%201/Screenshots/3_3.png)
+![](https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%201/Screenshots/3_4.png)
+![](https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%201/Screenshots/3_5.png)
+![](https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%201/Screenshots/3_6.png)
+![](https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%201/Screenshots/3_7.png)
+![](https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%201/Screenshots/3_8.png)
+
 ### Task 4:
 
+**Implementation:**
 * In this program, first we read the dataset and split it accordingly with target feature in ‘y’.
 ![](https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%201/Screenshots/4_1.PNG)
 
@@ -75,10 +89,30 @@ It comprises of resampling of the data to minimize the impacts of class imbalanc
 
 ### Task 5: 
 
+**Implementation:**
+In task (a), first loading the dataset using pandas library. As part of Exploratory data analysis, 
+* Displaying the csv dataset information using info().
+* Finding the total number of rows and columns in the dataset using shape().
+* Assigning alcohol column to x frame and wine type column to y frame and  applying the scatter plot and show the graph to analyze on this two columns.
+
+![](https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%201/Screenshots/5_a_Code.PNG)
+
+![](https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%201/Screenshots/5_a.PNG)
+
+* In task(b), loading the data set using pandas library.
+* Check the null values against the columns in the data set and remove the null values.
+* Pre-processing the data into x and y sets.
+* Splitting data into training data and testing data.
+•	From Scikit learn library, creating Gaussian Naïve Bayes model and fitting the data to the model. Predicting the data. Using metrics, finding the Naives Bayes classifier accuracy and the classification report.
+•	From Scikit learn library, creating linear SVM model and fitting the data to the model. Predicting the data. Using metrics, calculating the SVM classifier accuracy and the classification report.
+•	From Scikit learn library, creating KNN model (n_neighbours = 5) and fitting the data to the model. Predicting the data. Using metrics, calculating the KNN classifier accuracy and the classification report.
+
+
+
 ## Evaluation
 1.	From Task 1, it is observed that the accuracy score of KNN algorithm is higher than Naïve Bayes Algorithm.
 2.	In Task 2, we have calculated silhouette score i.e., 0.55 and cluster our customers into buying groups based off of their Annual Income and Spending Scores
-3.	.
+3.	For Task 3, We will be seeing a gradual increase in the graphs.
 4.	From Task 4, it is observed that the accuracy score of Count Vectorization is higher than that of Tfdif Vectorization.
 5.	.
 
