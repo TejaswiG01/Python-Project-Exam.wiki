@@ -103,25 +103,37 @@ In task (a), first loading the dataset using pandas library. As part of Explorat
 * Check the null values against the columns in the data set and remove the null values.
 * Pre-processing the data into x and y sets.
 * Splitting data into training data and testing data.
-•	From Scikit learn library, creating Gaussian Naïve Bayes model and fitting the data to the model. Predicting the data. Using metrics, finding the Naives Bayes classifier accuracy and the classification report.
-•	From Scikit learn library, creating linear SVM model and fitting the data to the model. Predicting the data. Using metrics, calculating the SVM classifier accuracy and the classification report.
-•	From Scikit learn library, creating KNN model (n_neighbours = 5) and fitting the data to the model. Predicting the data. Using metrics, calculating the KNN classifier accuracy and the classification report.
+* From Scikit learn library, creating Gaussian Naïve Bayes model and fitting the data to the model. Predicting the data. Using metrics, finding the Naives Bayes classifier accuracy and the classification report.
+* From Scikit learn library, creating linear SVM model and fitting the data to the model. Predicting the data. Using metrics, calculating the SVM classifier accuracy and the classification report.
+* From Scikit learn library, creating KNN model (n_neighbours = 5) and fitting the data to the model. Predicting the data. Using metrics, calculating the KNN classifier accuracy and the classification report.
 
+![](https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%201/Screenshots/5_b_Code.PNG)
 
+![](https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%201/Screenshots/5_b.PNG)
+
+* In task (c), loading the data set using pandas library.
+* Checking the null values against the colums in the data set and removed the null values.
+* Pre-processing the data into x and y sets.
+* Splitting data into training data and testing data.
+* From Scikit learn library, creating linear SVM model(kernel = linear) and fitting the data to the model. Predicting the data. Using metrics, finding the linear SVM classifier accuracy and the classification report.
+* From Scikit learn library, creating non- linear SVM model(kernel = rbf) and fitting the data to the model. Predicting the data. Using metrics, calculating the non linear SVM classifier accuracy and the classification report.
+
+![](https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%201/Screenshots/5_c_Code.PNG)
+![](https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%201/Screenshots/5_c.PNG)
 
 ## Evaluation
 1.	From Task 1, it is observed that the accuracy score of KNN algorithm is higher than Naïve Bayes Algorithm.
 2.	In Task 2, we have calculated silhouette score i.e., 0.55 and cluster our customers into buying groups based off of their Annual Income and Spending Scores
 3.	For Task 3, We will be seeing a gradual increase in the graphs.
 4.	From Task 4, it is observed that the accuracy score of Count Vectorization is higher than that of Tfdif Vectorization.
-5.	.
+5.	From Task 5, In first part for the dataset we have shown the data, displayed the data types for each column and applied scatter plot. In second part, we have found that accuracy of SVM is greater than KNN, KNN is greater than Naïve Bayes i.e SVM has the highest accuracy and Naïve Bayes has the least accuracy. In third part, linear SVM accuracy is higher than non linear SVM accuracy.
 
 ## Datasets
 1.	https://umkc.app.box.com/s/6cnan5zesgntmsxzlgbjwjoiii6fywmj
 2.	https://umkc.app.box.com/s/lwr3s70prbe3tdifzx6fblq7wqln54xq
 3.	https://umkc.app.box.com/s/de9bdscv3ys9ff1sjogbfzppzy1o477a
 4.	https://umkc.app.box.com/s/mlmyznn0667tbgui5urnzbos1i1c48qf
-5.	.
+5.	https://www.mldata.io/dataset-details/wine/
 
 
    
