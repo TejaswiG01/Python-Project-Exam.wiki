@@ -1,7 +1,7 @@
 ## Objective:
 The objective of this project is to gain basic understanding of Python and Machine Learning concepts in both supervised and unsupervised techniques and apply this knowledge so as to get optimal solution for each program that requires to do the following:
-1.	.
-2.	.
+1.	The objective of first task is dataset manipulation and a supervised method classification of our choice. 
+2.	The objective of second task is of applying a K-means unsupervised method to a given set of data. 
 3.	.
 4.	Cleaning the text data of the given dataset and applying the techniques for transforming the text data into numeric format using Count Vectorization and Tfidf Vectorization followed by evaluating the model and interpreting the result.
 5.	.
@@ -17,9 +17,50 @@ The workflow is common across all the programs:
 
 ## Approaches:
 ### Task 1: 
+**Implementation:**
+* In this program, initially we have loaded the given data set and created data frame by using pandas library.
+* Then sliced the target column i.e., ‘class’ of dataset into “y” and remaining other columns into “x”.
+* Now we have split the dataset into train and test by using train_test_spilt method with test size 0.4 and with the random_state=0.
+* For implementing Naive Bayes algorithm created GaussianNB() object.
+* By using x_test data we found predictions.
+* Calculated the accuracy score for the test data, evaluated the model.
+* Generated the classification report for the predicated data and for test data.
+* Then applied KNN classification algorithm.
+* Now calculated the score for the test data.
+* By using matplot library we have visualized the data using line graph.
+
+![](https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%201/Screenshots/code_1.JPG)
+![](https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%201/Screenshots/output_1.JPG)
+
+**Problems with Imbalanced Datasheet:**
+When dealing with imbalanced dataset, the core problem is that ML algorithms generate inaccurate information. That's because these other algorithms show preference and toward the class of the large percentage. ML algorithms are not going to find minority class because they are in the dataset much less. Understand that we have 1%  minority class but also 99 % majority class data then ML algorithms classify them all correspond to majority class.
+
+**Data approach to Handle Imbalanced Datasheet:**
+It comprises of resampling of the data to minimize the impacts of class imbalance. The method to data has received tremendous acknowledgement among practitioners because it's much more flexible to allow the use of the genetic algorithm.  Over-sampling and under-sampling are the two most popular techniques.
+* Over-sampling raises the number of members of the minority class in the course sample. The benefit of over-sampling is that no data from the training samples is lost, since all minority and significant percentage class observations are maintained. By contrast, it's prone to overfitting.
+* Under-sampling, unlike over-sampling, seeks to reduce the number of predominant samples to match the allocation of the groups. Since it eliminates findings from the original data set, valuable information can be discarded.
+
 ### Task 2:
+**Implementation:**
+* Initially we have loaded the given data set and created data frame by using pandas library.
+* Then checked the data for null values of which there were no null values.
+* After that required data is taken from the entire dataset.
+* Then plotted a graph for visualizing the data which was created in the above step.
+* For determine the number of clusters elbow graph was created and displayed.
+* The data showed 5 clusters would be optimal so then the data was trained with 5 clusters.
+* Then the silhouette score was calculated as well as a final scatter plot with the clustered data is displayed.
+
+![](https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%201/Screenshots/2_1.JPG)
+![](https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%201/Screenshots/2_2.JPG)
+![](https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%201/Screenshots/2_3.JPG)
+![](https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%201/Screenshots/2_4.JPG)
+![](https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%201/Screenshots/2_5.JPG)
+![](https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%201/Screenshots/2_6.JPG)
+![](https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%201/Screenshots/2_7.JPG)
+
 ### Task 3:
 ### Task 4:
+
 * In this program, first we read the dataset and split it accordingly with target feature in ‘y’.
 ![](https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%201/Screenshots/4_1.PNG)
 
@@ -32,7 +73,24 @@ The workflow is common across all the programs:
 ![](https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%201/Screenshots/4_5.PNG)
 ![](https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%201/Screenshots/4_6.PNG)
 
-### Task 5:    
+### Task 5: 
+
+## Evaluation
+1.	From Task 1, it is observed that the accuracy score of KNN algorithm is higher than Naïve Bayes Algorithm.
+2.	In Task 2, we have calculated silhouette score i.e., 0.55 and cluster our customers into buying groups based off of their Annual Income and Spending Scores
+3.	.
+4.	From Task 4, it is observed that the accuracy score of Count Vectorization is higher than that of Tfdif Vectorization.
+5.	.
+
+## Datasets
+1.	https://umkc.app.box.com/s/6cnan5zesgntmsxzlgbjwjoiii6fywmj
+2.	https://umkc.app.box.com/s/lwr3s70prbe3tdifzx6fblq7wqln54xq
+3.	https://umkc.app.box.com/s/de9bdscv3ys9ff1sjogbfzppzy1o477a
+4.	https://umkc.app.box.com/s/mlmyznn0667tbgui5urnzbos1i1c48qf
+5.	.
+
+
+   
 
 
 
