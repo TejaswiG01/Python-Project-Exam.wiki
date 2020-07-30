@@ -47,6 +47,14 @@ The workflow is common across all the tasks:
 
 ### Task1:
 
+Implement text classification on the review’s sentiment datasetusing CNN model.
+
+a. Include Embedding layer in the design of your models and report if that leads to a better performance
+
+b. Plot loss of the model and report if you see any overfitting problem
+
+c. What techniques you can apply to fix overfitting model
+
 #### Implementation with Code & Output:
 
 Importing  all the required libraries.
@@ -88,6 +96,13 @@ Loss has increased and hence it is an overfitting model.
 
 
 ### Task2:
+
+Implement text classification on the 20news_group dataset using LSTM model.
+
+a. Include Embedding layer in the design of your models and report if that leads to a better performance
+
+b. Plot loss of the model and report if you see any overfitting problem
+
 #### Implementation with Code & Output:
 Importing the required libraries
 Preparing training and testing data from the given dataset.
@@ -128,6 +143,17 @@ Performance increased after adding embedding layer.
 
 
 ### Task3:
+
+Implement image classification with CNN model, using one of the below datasets:
+
+https://www.kaggle.com/slothkong/10-monkey-species
+
+https://www.kaggle.com/prasunroy/natural-images
+
+a. Report your classification result with and without doing scaling
+
+b.Save the model and then predict on one of the test data. Report the prediction and check if it has been predicted correctly or not
+
 
 #### Implementation with Code & Output:
 Installing scikit-image and opencv-python libraries.
@@ -191,6 +217,10 @@ Accuracy has been changed before scaling and after scaling. The predicted value 
 
 ### Task4:
 
+The  purpose  of  this  question  is  to  learn  about  text  generation.  Use New  York  Times Comments and Headlinesto train a text generation language model which can be used to generate News Headlines
+
+a.Pass a sample headline or word to the model and predict the generated headline
+
 #### Implementation with Code & Output:
 
 In this program, first we import the required libraries and load the dataset of news headlines.
@@ -228,42 +258,61 @@ The model has produced a fine output for given seed text US, India and Coronavir
 
 ### Task5:
 
+Apply  Autoencoder  on  theCifar_10dataset and  then  pass  the  result  of  Autoencoder  to CNN or LSTM or three layers model to classify data
+
+a.Repeat the same thing with PCA (apply PCA on the dataset and then pass the result to CNN or LSTM or three layers model)
+
+b.Compare the result of both approach
+
 #### Implementation with Code & Output:
 First import all the necessary libraries.
 Normalize train and test data and then reshape.
 
+[[https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task5_Screenshots/1.jpeg]]
+
+[[https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task5_Screenshots/2.jpeg]]
 
 Add the encoding layer with padding same.
 Also add the decoding layer with activation sigmoid.
 
-
- 
+[[https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task5_Screenshots/3.jpeg]]
              	
- 
- 
 Now compile the autoencoder and print the summary.
 
+[[https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task5_Screenshots/4.jpeg]]
+
  
 Plot the history object and then predict the loss and accuracy.
- 
- 
 
+[[https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task5_Screenshots/5.jpeg]] 
 
+[[https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task5_Screenshots/6.jpeg]] 
 
- 
+[[https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task5_Screenshots/7.jpeg]]
+
+Creating the Sequential model and finding the accuracy
+
+[[https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task5_Screenshots/8.jpeg]]
+
+[[https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task5_Screenshots/9.jpeg]]
+
 a) Repeat the same thing with PCA (apply PCA on the dataset and then pass the result to CNN or LSTM or three layers model)
+
 Import the necessary libraries.
- 
 Read the train and the test data.
 Reshape the train and the test data into two dimensional to fit into PCA.
-
-
 Now import PCA and then fit x_train_flat and x_test_flat into PCA
- Initialize the sequential model with the convolutional layers.
+Initialize the sequential model with the convolutional layers.
 Compile the model
 Plot the history object and then predict the loss and accuracy.
- 
 
+[[https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task5_Screenshots/10.jpeg]]
+
+[[https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task5_Screenshots/11.jpeg]]
+
+[[https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task5_Screenshots/12.jpeg]]
+
+[[https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task5_Screenshots/13.jpeg]]
 
 
 #### Conclusion:
