@@ -276,9 +276,9 @@ Normalize train and test data and then reshape.
 Add the encoding layer with padding same.
 Also add the decoding layer with activation sigmoid.
 
-![](https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task5_Screenshots/3.jpeg)
-
 Now compile the autoencoder and print the summary.
+
+![](https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task5_Screenshots/3.jpeg)
 
 ![](https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task5_Screenshots/4.jpeg)
 
