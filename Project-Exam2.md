@@ -268,35 +268,35 @@ b.Compare the result of both approach
 First import all the necessary libraries.
 Normalize train and test data and then reshape.
 
-[[https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task5_Screenshots/1.jpeg]]
-
-[[https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task5_Screenshots/2.jpeg]]
-
 ![](https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task5_Screenshots/1.jpeg)
+
+![](https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task5_Screenshots/2.jpeg)
+
 
 Add the encoding layer with padding same.
 Also add the decoding layer with activation sigmoid.
 
-[[https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task5_Screenshots/3.jpeg]]
-             	
+![](https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task5_Screenshots/3.jpeg)
+
 Now compile the autoencoder and print the summary.
 
-[[https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task5_Screenshots/4.jpeg]]
+![](https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task5_Screenshots/4.jpeg)
 
  
 Plot the history object and then predict the loss and accuracy.
 
-[[https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task5_Screenshots/5.jpeg]] 
+![](https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task5_Screenshots/5.jpeg)
 
-[[https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task5_Screenshots/7.jpeg]] 
+![](https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task5_Screenshots/6.jpeg)
 
-[[https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task5_Screenshots/8.jpeg]]
+![](https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task5_Screenshots/7.jpeg)
 
 Creating the Sequential model and finding the accuracy
 
-[[https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task5_Screenshots/8.jpeg]]
+![](https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task5_Screenshots/8.jpeg)
 
-[[https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task5_Screenshots/9.jpeg]]
+![](https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task5_Screenshots/9.jpeg)
+
 
 a) Repeat the same thing with PCA (apply PCA on the dataset and then pass the result to CNN or LSTM or three layers model)
 
@@ -308,13 +308,13 @@ Initialize the sequential model with the convolutional layers.
 Compile the model
 Plot the history object and then predict the loss and accuracy.
 
-[[https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task5_Screenshots/10.jpeg]]
+![](https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task5_Screenshots/10.jpeg)
 
-[[https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task5_Screenshots/11.jpeg]]
+![](https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task5_Screenshots/11.jpeg)
 
-[[https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task5_Screenshots/12.jpeg]]
+![](https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task5_Screenshots/12.jpeg)
 
-[[https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task5_Screenshots/13.jpeg]]
+![](https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task5_Screenshots/13.jpeg)
 
 
 #### Conclusion:
