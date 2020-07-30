@@ -68,16 +68,12 @@ Importing  embedding from keras layers.
 Adding embedding hidden layer.
 Fitting the data and compiling the model.
 Calculating  accuracy and print accuracy value.
-
 [[https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task1_Screenshots/1d.PNG]]
 
 Plotting loss and accuracy.
 [[https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task1_Screenshots/1e.PNG]]
 Adding hidden embedding layers reduces this overfitting problem.
 [[https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task1_Screenshots/1f.PNG]]
-
-
-
 
 #### Conclusion:
 Loss has increased and hence it is an overfitting model.
@@ -87,63 +83,78 @@ Loss has increased and hence it is an overfitting model.
 #### Implementation with Code & Output:
 Importing the required libraries
 Preparing training and testing data from the given dataset.
+[[https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task2_Screenshots/1.PNG]]
 	
 Applying tokenization and printing unique tokens.
-	
+[[https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task2_Screenshots/2.PNG]]	
+
 Applying to_categorial encoding to convert categorial data to numerical data.
-	
-Splitting to train and test data
+[[https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task2_Screenshots/3.PNG]]
+
+Splitting to train and test data.
+[[https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task2_Screenshots/4.PNG]]
 
 Creating sequential model and adding embedding layer to it.
 Compiling the model and display the summary.
-	
+[[https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task2_Screenshots/5.PNG]]
+
 Displaying the size of splitted train and test data.
-   	
+[[https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task2_Screenshots/6.PNG]]
+
 Creating a history object by model fitting.
+[[https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task2_Screenshots/7.PNG]]
 	
 Plotting the accuracy and loss.
+[[https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task2_Screenshots/8.PNG]]
 
 #### Conclusion:
 Performance increased after adding embedding layer.
-
 
 
 ### Task3:
 
 #### Implementation with Code & Output:
 Installing scikit-image and opencv-python libraries.
-
+[[https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task3_Screenshots/1.PNG]]
             
 Importing all other required libraries.
 Read training and the testing data.
 From labels.txt, add the label names to the column.
 Printing the content in 'common name' column to check.
-            
+[[https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task3_Screenshots/2.PNG]]
 
 Now Print the images with the different labels.
+[[https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task3_Screenshots/3.PNG]]
            
 Importing tqdm and then append all the folder names to read the image data and store in array.
-          
+[[https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task3_Screenshots/4.PNG]]          
 
 Using hot encoder, convert categorical columns to numerical columns.
 Creating the sequential model.
+[[https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task3_Screenshots/5.PNG]]
           
 Compiling the model and get the summary.
+[[https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task3_Screenshots/6.PNG]]
 
 Applying the history object and predicting the accuracy and loss.
+[[https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task3_Screenshots/7.PNG]]
 
 Plotting the loss and accuracy.
-           
+[[https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task3_Screenshots/8.PNG]]
+
 Fitting  it to the standard scaler and  initializing the model.
- 	
+[[https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task3_Screenshots/9.PNG]] 	
 
 Applying the history object and Predicting the loss and accuracy.
-
+[[https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task3_Screenshots/10.PNG]]
 
 Plotting the loss and accuracy.
+[[https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task3_Screenshots/11.PNG]]
 
 Saving the model and displaying the actual and predicted values for images.
-	
+[[https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task3_Screenshots/12.PNG]]
+[[https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task3_Screenshots/13.PNG]]
+[[https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task3_Screenshots/14.PNG]]	
 
 
 
