@@ -286,9 +286,9 @@ Plot the history object and then predict the loss and accuracy.
 
 [[https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task5_Screenshots/5.jpeg]] 
 
-[[https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task5_Screenshots/6.jpeg]] 
+[[https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task5_Screenshots/7.jpeg]] 
 
-[[https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task5_Screenshots/7.jpeg]]
+[[https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task5_Screenshots/8.jpeg]]
 
 Creating the Sequential model and finding the accuracy
 
