@@ -272,6 +272,8 @@ Normalize train and test data and then reshape.
 
 [[https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task5_Screenshots/2.jpeg]]
 
+[[https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Task5_Screenshots/1.jpeg]]
+
 Add the encoding layer with padding same.
 Also add the decoding layer with activation sigmoid.
 
