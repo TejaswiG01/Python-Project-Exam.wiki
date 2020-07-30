@@ -326,4 +326,4 @@ We have successfully applied the concepts and obtained the required accurate out
 
 #### [Click here for Source Code](https://github.com/TejaswiG01/Python-Project-Exam/tree/master/Exam%202/SourceCode)
 #### [Click here for Report](https://github.com/TejaswiG01/Python-Project-Exam/blob/master/Exam%202/Documentation/Project-Exam2%20Report.docx)
-#### [Click here for Video ](https://github.com/TejaswiG01/Python-Project-Exam/tree/master/Exam%202/Video)
+#### [Click here for Video ](https://www.loom.com/share/ca6e25564b0b4a72ac1eb5df25748238)
